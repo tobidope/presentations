@@ -15,7 +15,7 @@
     <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
     <maven.compile.skip>true</maven.compile.skip>
     <skipTests>true</skipTests>
-    <revealjs.version>5.2.1</revealjs.version>
+    <revealjs.version>6.0.2</revealjs.version>
   </properties>
 
   <distributionManagement>
